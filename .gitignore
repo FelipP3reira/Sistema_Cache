@@ -10,3 +10,6 @@ dist/
 build/
 .env
 .coverage
+
+# Demo local (não versionado)
+demo.py
